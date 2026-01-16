@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MCQ Smart Reviewer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <h1>📚  Vince & Vielle</h1>
+    <h3>  ✨Review today, succeed tomorrow.✨</h4>
+    <p class="subtitle"></p>
+
+    <!-- ADD QUESTION CARD -->
+    <div class="card">
+        <h2>➕ Add New Question</h2>
+
+        <input type="text" id="questionInput" placeholder="Type the question here">
+        <input type="text" id="answerInput" placeholder="Type the correct answer">
+
+        <select id="subjectInput">
+            <option value="">Select Subject</option>
+            <option value="science">Science</option>
+            <option value="english">English</option>
+            <option value="math">Math</option>
+            <option value="sibika">Sibika</option>
+            <option value="mapeh">MAPEH</option>
+            <option value="computer">Computer</option>
+            <option value="gmrc">GMRC</option>
+        </select>
+
+        <button class="primary-btn" onclick="addQuestion()">Add Question</button>
+    </div>
+
+    <!-- QUIZ CARD -->
+    <div class="card quiz-card">
+        <h2>📝 Quiz Time</h2>
+
+        <h3 id="questionText">No questions yet</h3>
+        <div id="choices" class="choices"></div>
+
+        <p id="result"></p>
+
+        <div class="btn-group">
+            <button class="secondary-btn" onclick="nextQuestion()">Next</button>
+            <button class="secondary-btn" onclick="shuffleQuestions()">Shuffle</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
